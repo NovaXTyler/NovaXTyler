@@ -12,6 +12,28 @@
 
 ---
 
+# 🌟 My Channels:
+<div align="center">
+  
+  ### 🔥 Main Account
+  <a href="https://t.me/TylerDurden21" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_NovaXTyler_Main-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Main Account">
+  </a>
+  
+  ### 📢 Primary Channel
+  <a href="https://t.me/NovaXTylerOfficial" target="_blank">
+    <img src="https://img.shields.io/badge/📢_NovaXTyler_Official-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Official Channel">
+  </a>
+  
+  ### 👥 Community Channel
+  <a href="https://t.me/NovaXTylerCommunity" target="_blank">
+    <img src="https://img.shields.io/badge/👥_NovaXTyler_Community-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Community Channel">
+  </a>
+  
+</div>
+
+---
+
 # 💻 Tech Stack:
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
